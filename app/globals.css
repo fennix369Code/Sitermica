@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-industrial-blue: #0f172a;
+  --color-industrial-blue-light: #1e293b;
+  --color-technical-green: #047857;
+  --color-technical-green-hover: #064e3b;
+  --color-metallic-gray: #64748b;
+  --color-metallic-gray-light: #f1f5f9;
+  
+  /* Flatten border radii for clean minimalism */
+  --radius-2xl: 0.125rem;
+  --radius-xl: 0.125rem;
+  --radius-lg: 0.125rem;
+  --radius-md: 0.125rem;
+  --radius: 0.125rem;
+  
+  /* Flatten shadows for clean minimalism */
+  --shadow-2xl: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-xl: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-lg: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  
+  --font-sans: var(--font-open-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  border-top: 8px solid var(--color-technical-green); /* Technical green top border */
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
